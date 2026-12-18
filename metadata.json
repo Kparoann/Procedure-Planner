@@ -1,0 +1,6 @@
+{
+  "name": "AeroFlow Surgical",
+  "description": "Procedural CT-to-3D flow-matching depth synthesis, MPR diagnostic viewer, surgical device tracking, and structured clinical reporting workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
